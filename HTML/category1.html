@@ -6,43 +6,50 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-<h1>萬善廟</h1>
-<a href="../index.html">← 回到上一頁</a>
+<header>
+  <h1>萬善廟</h1>
+  <p class="intro">(廟宇地址)</p>
+  <a class="back-link" href="../index.html">← 回到上一頁</a>
+</header>
 
+<main>
+  <section class="gallery">
+    <div class="photo">
+      <h3>萬善廟正面</h3>
+      <a href="c1_photo/photo1.html">
+        <img src="../img/1/1.jpg" alt="萬善廟正面" onclick="openPopup(this)">
+      </a>
+    </div>
 
-<p class="intro">
-  (廟宇地址)
-</p>
+    <div class="photo">
+      <h3>萬民永賴</h3>
+      <a href="c1_photo/photo2.html">
+        <img src="../img/1/2.jpg" alt="萬民永賴" onclick="openPopup(this)">
+      </a>
+    </div>
 
+    <div class="photo">
+      <h3>聖德佑民</h3>
+      <a href="c1_photo/photo3.html">
+        <img src="../img/1/3.jpg" alt="聖德佑民" onclick="openPopup(this)">
+      </a>
+    </div>
 
-<div class="gallery">
+    <div class="photo">
+      <h3>萬跡善崇</h3>
+      <a href="../photo/city-lights.html">
+        <img src="../img/1/4.jpg" alt="萬跡善崇" onclick="openPopup(this)">
+      </a>
+    </div>
 
-  <div class="photo">
-    <h3><a href="c1_photo/photo1.html">萬善廟正面</a></h3>
-    <img src="../img/1/1.jpg" alt="Forest Path" onclick="openPopup(this)">
-  </div>
-
-  <div class="photo">
-    <h3><a href="c1_photo/photo2.html">萬民永賴</a></h3>
-    <img src="../img/1/2.jpg" alt="Sunny Beach" onclick="openPopup(this)">
-  </div>
-
-  <div class="photo">
-    <h3><a href="c1_photo/photo3.html">聖德佑民</a></h3>
-    <img src="../img/1/3.jpg" alt="Mountain View" onclick="openPopup(this)">
-  </div>
-
-  <div class="photo">
-    <h3><a href="../photo/city-lights.html">萬跡善崇</a></h3>
-    <img src="../img/1/4.jpg" alt="City Lights" onclick="openPopup(this)">
-  </div>
-
-  <div class="photo">
-    <h3><a href="../photo/river-side.html">威靈顯赫</a></h3>
-    <img src="../img/1/5.jpg" alt="River Side" onclick="openPopup(this)">
-  </div>
-
-</div>
+    <div class="photo">
+      <h3>威靈顯赫</h3>
+      <a href="../photo/river-side.html">
+        <img src="../img/1/5.jpg" alt="威靈顯赫" onclick="openPopup(this)">
+      </a>
+    </div>
+  </section>
+</main>
 
 <!-- Popup -->
 <div id="popup" class="popup" onclick="closePopup()">
